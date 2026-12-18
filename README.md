@@ -80,7 +80,6 @@ The master script runs the build script followed by the conservative and liberal
 - Generate dot‑and‑whisker plots  
 - Export figures directly from the analysis scripts to `output/figures/`
 
-**Replication note:** `03_liberal_analysis.do` currently loads `data/conservative_pairs.dta`. The build script restricts `justice1` in that file to conservative justices, so none of the liberal justice codes used to define `justice_sorted` match. This leaves `justice_sorted` missing for every observation in the liberal analysis.
 
 ---
 
